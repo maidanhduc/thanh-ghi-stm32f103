@@ -8,9 +8,9 @@
 #define NVIC_ISER0 *((uint32_t *)(0xE000E100))
 #define NVIC_ISER1 *((uint32_t *)(0xE000E104))
 
-#define EXTI_RISING_MODE 					0x00
-#define EXTI_FALLING_MODE 				0x01
-#define EXTI_BOTH_MODE 						0x02
+#define EXTI_RISING_MODE 					0
+#define EXTI_FALLING_MODE 				1
+#define EXTI_BOTH_MODE 						2
 
 typedef struct{
 	__32BIT IMR;

@@ -47,7 +47,7 @@ void EXTI_Init(uint16_t gpio_pin,volatile GPIO_Typedef* port, uint8_t mode){
 		AFIO->EXTICR4.REG &= (uint32_t)~(0xF << shift);
 		AFIO->EXTICR4.REG |= (uint32_t)(port_code << shift);
 	}
-		EXTI->IMR.REG |= (1 << pin);
+		EXTI->IMR.REG |= (5 << pin);
 	if (mode == EXTI_RISING_MODE){
 		EXTI->RTSR.REG |= (1 << pin);
 		EXTI->FTSR.REG &= ~(1 << pin);

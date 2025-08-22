@@ -22,7 +22,7 @@ void GPIO_Config(volatile GPIO_Typedef *GPIOx, uint16_t pin, uint32_t mode){
 					config = (0x03 << 0) | (0x01 << 2);
 					break;
 				case GPIO_MODE_INPUT_PU :
-					config = (0x00 << 0) | (0x03 << 2);
+					config = (0x00 << 0) | (0x02 << 2);
 				  GPIOx->ODR.REG |= (1 << position); // set bit len 1
 					break;
 				case GPIO_MODE_INPUT_PD :
@@ -30,7 +30,7 @@ void GPIO_Config(volatile GPIO_Typedef *GPIOx, uint16_t pin, uint32_t mode){
 					GPIOx->ODR.REG &= ~(1 << position); // clear bit ve 0
 					break;
 				case GPIO_MODE_INPUT_FLOATING :
-					config = (0x00 << 0) | (0x01 << 2);
+					config = (0x00 << 0) | (0x01 << 2); // 0000 0100
 					break;
 				case GPIO_MODE_INPUT_ANALOG :
 					config = (0x00 << 0) | (0x00 << 2);
